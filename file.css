@@ -1,0 +1,203 @@
+﻿/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family:fcb-condensed-bold, Arial, Helvetica Neue, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* WRAPPER */
+#wraper {
+    width: 1200px;
+    margin: auto;
+    background: white;
+}
+
+/* TOP SECTION */
+#top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #111; /* dark premium look */
+    color: white;
+}
+
+
+
+.logo-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;          /* text color */
+    font-size: 48px;       /* letter size adjusted */
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px black; /* optional for readability */
+}
+
+#logo {
+    display: flex;          /* makes items in one row */
+    align-items: center;    /* vertical alignment */
+}
+
+#logo img {
+    height: 80px;
+    margin-right: 10px;
+}
+
+.company-name {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;   /* prevents text going to next line */
+}
+
+
+/* SOCIAL MEDIA */
+#social-media {
+    text-align: right;
+    font-weight: bold;
+}
+
+#social-media ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#social-media ul li {
+    margin-left: 10px;
+}
+
+#social-media img {
+    width: 30px;
+    height: 30px;
+}
+
+/* NAVIGATION BAR */
+#topnav {
+    background: #8B0000; /* Barcelona red vibe */
+}
+
+#topnav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+#topnav ul li {
+    margin: 0 15px;
+}
+
+#topnav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+#topnav ul li a:hover {
+    background: #000080; /* deep blue */
+    border-radius: 5px;
+}
+
+/* BANNER */
+	#banner img {
+	    width: 100%;
+	    height: 450px;
+	    object-fit: cover;
+}
+
+/* SUB BANNER */
+#subbanner {
+    background: #000080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    text-decoration:bold;
+}
+
+/* CONTENT */
+#cotent {
+    padding: 30px;
+}
+
+#cotent h2 {
+    margin-bottom: 10px;
+    color: #8B0000;
+}
+
+#cotent p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* GALLERY */
+#gallary {
+    margin-top: 25px;
+}
+
+#gallary img {
+	height :232;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+/* HOVER ZOOM EFFECT */
+#gallary img:hover {
+    transform: scale(1.05);
+}
+
+/* VEHICLE GALLERY */
+#cotent img {
+    margin: 10px;
+    width: 30%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#cotent img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+#footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE (IMPORTANT) */
+@media (max-width: 768px) {
+    #wraper {
+        width: 100%;
+    }
+
+    #top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #topnav ul {
+        flex-direction: column;
+    }
+
+    #cotent img {
+        width: 100%;
+    }
+}

@@ -1,0 +1,183 @@
+﻿/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+/* TOP SECTION */
+#top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #111; /* dark premium look */
+    color: white;
+}
+
+.logo-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;          /* text color */
+    font-size: 48px;       /* letter size adjusted */
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px black; /* optional for readability */
+}
+
+#logo {
+    display: flex;          /* makes items in one row */
+    align-items: center;    /* vertical alignment */
+}
+
+#logo img {
+    height: 80px;
+    margin-right: 10px;
+}
+
+.company-name {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;   /* prevents text going to next line */
+}
+
+
+/* SOCIAL MEDIA */
+#social-media {
+    text-align: right;
+    font-weight: bold;
+}
+
+#social-media ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#social-media ul li {
+    margin-left: 10px;
+}
+
+#social-media img {
+    width: 30px;
+    height: 30px;
+}
+
+/* NAVIGATION BAR */
+#topnav {
+    background: #8B0000; /* Barcelona red vibe */
+}
+
+#topnav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+#topnav ul li {
+    margin: 0 15px;
+}
+
+#topnav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+#topnav ul li a:hover {
+    background: #000080; /* deep blue */
+    border-radius: 5px;
+}
+
+
+
+/* BANNER */
+	#banner img {
+	    width: 100%;
+	    height: 450px;
+	    object-fit: cover;
+}
+
+/* Services Grid */
+#services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+
+.service-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 20px;
+    width: calc(33% - 20px);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.service-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+#footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    .service-card {
+        width: 48%;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+    .service-card {
+        width: 100%;
+    }
+}

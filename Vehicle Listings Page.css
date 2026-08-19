@@ -1,0 +1,238 @@
+﻿/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family:fcb-condensed-bold, Arial, Helvetica Neue, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* WRAPPER */
+#wraper {
+    width: 1200px;
+    margin: auto;
+    background: white;
+}
+
+
+/* TOP SECTION */
+#top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #111; /* dark premium look */
+    color: white;
+}
+
+.logo-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;          /* text color */
+    font-size: 48px;       /* letter size adjusted */
+    font-weight: bold;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-shadow: 1px 1px 2px black; /* optional for readability */
+}
+
+#logo {
+    display: flex;          /* makes items in one row */
+    align-items: center;    /* vertical alignment */
+}
+
+#logo img {
+    height: 80px;
+    margin-right: 10px;
+}
+
+.company-name {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;   /* prevents text going to next line */
+}
+
+/* NAVIGATION BAR */
+#topnav {
+    background: #8B0000; /* Barcelona red vibe */
+}
+
+#topnav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+#topnav ul li {
+    margin: 0 15px;
+}
+
+#topnav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+#topnav ul li a:hover {
+    background: #000080; /* deep blue */
+    border-radius: 5px;
+}
+
+/* SOCIAL MEDIA */
+#social-media {
+    text-align: right;
+    font-weight: bold;
+}
+
+#social-media ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#social-media ul li {
+    margin-left: 10px;
+}
+
+#social-media img {
+    width: 30px;
+    height: 30px;
+}
+
+/* BANNER */
+	#banner img {
+	    width: 100%;
+	    height: 450px;
+	    object-fit: cover;
+}
+
+
+#vehicle-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: space-between;
+}
+
+.vehicle-card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 15px;
+    width: calc(33% - 20px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.vehicle-card img {
+    width: 85%;
+    border-radius: 10px;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.vehicle-card h3 {
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+.vehicle-card p {
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Buttons */
+.vehicle-btns {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.vehicle-btns .btn {
+    padding: 8px 12px;
+    background-color: #8B0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.vehicle-btns .btn:hover {
+    background-color: #000080;
+    transform: scale(1.05);
+}
+
+.vehicle-btns .btn-inquire {
+    background-color: #FFD700; /* gold accent */
+    color: #111;
+}
+
+.vehicle-btns .btn-inquire:hover {
+    background-color: #FFA500;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .vehicle-card {
+        width: 48%;
+    }
+}
+
+@media (max-width: 600px) {
+    .vehicle-card {
+        width: 100%;
+    }
+}
+
+/* FOOTER */
+#footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE (IMPORTANT) */
+@media (max-width: 768px) {
+    #wraper {
+        width: 100%;
+    }
+
+    #top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #topnav ul {
+        flex-direction: column;
+    }
+
+    #cotent img {
+        width: 100%;
+    }
+}
+
+
